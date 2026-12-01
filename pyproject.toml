@@ -23,7 +23,7 @@ classifiers = [
 # Compatible ranges for installers (pipx); exact pins live in requirements-dev.lock.
 dependencies = [
     "cryptography>=44,<51",
-    "httpx>=0.28,<0.29",
+    "httpx>=0.28,<0.30",
     "keyring>=25.7,<26",
     "platformdirs>=4.3,<5",
     "PyJWT>=2.10,<3",
