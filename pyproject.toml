@@ -22,7 +22,7 @@ classifiers = [
 ]
 # Compatible ranges for installers (pipx); exact pins live in requirements-dev.lock.
 dependencies = [
-    "cryptography>=44,<51",
+    "cryptography>=44,<52",
     "httpx>=0.28,<0.29",
     "keyring>=25.7,<26",
     "platformdirs>=4.3,<5",
